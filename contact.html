@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html>
+    <head>
+
+      <link rel="stylesheet" href="css/style.css.css">
+
+        <title>Modise Computer Training Center | Contact Us</title>
+        <div class="get-started">
+          <a href="index.html">Home</a>
+      <a href="about.html">About Us</a>
+      <a href="enquiry.html">Enquiries</a>
+      <a href="services.html">Services</a>
+      <a href="contact.html">Contact Us</a>
+      
+            <h2>Get Started Today</h2>
+            <p>
+              Take the next step toward your digital future. Contact us directly to learn more about upcoming courses and enrollment.
+            </p>
+            <div class="contact-info">
+              <span>📞 Call us: 081 498 0181</span>
+              <span>📧 Email: <a href="mailto:info@modisectc.co.za">info@modisectc.co.za</a></span>
+            </div>
+            <div class="footer">
+              Modise Computer Training Center<br>
+              Your journey to digital empowerment begins here.
+            </div>
+          </div>
+        
+    </head>
+
+    
+  <script src="/script.js"></script>
+<button class="accordion">Section 1</button>
+<div class="panel">Content for section 1...</div>
+
+<script>
+  document.querySelectorAll(".accordion").forEach(btn => {
+    btn.addEventListener("click", () => {
+      btn.classList.toggle("active");
+      const panel = btn.nextElementSibling;
+      panel.style.display = panel.style.display === "block" ? "none" : "block";
+    });
+  });
+</script>
+<ul>
+  <li><a href="#tab1">Tab 1</a></li>
+  <li><a href="#tab2">Tab 2</a></li>
+</ul>
+<div id="tab1">Content for Tab 1</div>
+<div id="tab2">Content for Tab 2</div>
+
+<script>
+  $(function() {
+    $("ul li a").click(function(e) {
+      e.preventDefault();
+      $("div").hide();
+      $($(this).attr("href")).show();
+    });
+  });
+</script>
+<button id="openModal">Open Modal</button>
+<div id="myModal" class="modal">
+  <div class="modal-content">
+    <span id="closeModal">&times;</span>
+    <p>This is a modal window!</p>
+  </div>
+</div>
+
+<script>
+  const modal = document.getElementById("myModal");
+  document.getElementById("openModal").onclick = () => modal.style.display = "block";
+  document.getElementById("closeModal").onclick = () => modal.style.display = "none";
+</script>
+
+<body>
+  <div id="map"></div>
+
+  <script src="https://unpkg.com/leaflet/dist/leaflet.js"></script>
+  <script>
+    // Coordinates for Dipetlelwane, South Africa (approximate)
+    const dipetlelwaneCoords = [-25.421, 25.550]; 
+
+    const map = L.map('map').setView(dipetlelwaneCoords, 13);
+
+    L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', {
+      attribution: '© OpenStreetMap contributors'
+    }).addTo(map);
+
+    L.marker(dipetlelwaneCoords).addTo(map)
+      .bindPopup("Dipetlelwane, South Africa")
+      .openPopup();
+  </script>
+</body>
+<div id="box"></div>
+<style>
+  #box { width: 50px;; height: 50px;px; background:red; transition:transform 0.5s ease; }
+  #box.active { transform: rotate(45deg) scale(0.5); }
+</style>
+<script>
+  document.getElementById("box").addEventListener("click", function() {
+    this.classList.toggle("active");
+  });
+</script>
+<img src="thumb.jpg" id="thumbnail" style="width:100px;">
+<div id="lightbox" style="display:none;">
+  <img src="large.jpg" style="width:500px;">
+</div>
+
+<script>
+  document.getElementById("thumbnail").onclick = () => {
+    document.getElementById("lightbox").style.display = "block";
+  };
+  document.getElementById("lightbox").onclick = () => {
+    document.getElementById("lightbox").style.display = "none";
+  };
+</script>
+<div id="posts"></div>
+
+<script>
+  // Example data (could come from an API)
+  const posts = [
+    { title: "Modise Computer college", content: "Learn the basic computing." },
+    { title: "Basic computing", content: "Gaining Computer skills." },
+    { title: "Best Practices", content: "Bringing Light to the community." }
+  ];
+
+  const container = document.getElementById("posts");
+
+  // Dynamically load posts
+  posts.forEach(post => {
+    const div = document.createElement("div");
+    div.className = "post";
+    div.innerHTML = `<h3>${post.title}</h3><p>${post.content}</p>`;
+    container.appendChild(div);
+  });
+</script>
+<input type="text" id="searchBox" placeholder="Search posts...">
+<div id="posts"></div>
+
+<script>
+  const posts = [
+    { title: "Modise Computer college", content: "Learn the basic computing." },
+    { title: "Basic Computing", content: "Gaining Computer skills." },
+    { title: "Best Practices", content: "Bringing Light to the Community." }
+  ];
+
+  const container = document.getElementById("posts");
+
+  function displayPosts(filteredPosts) {
+    container.innerHTML = ""; // clear old content
+    filteredPosts.forEach(post => {
+      const div = document.createElement("div");
+      div.className = "post";
+      div.innerHTML = `<h3>${post.title}</h3><p>${post.content}</p>`;
+      container.appendChild(div);
+    });
+  }
+
+  // Initial load
+  displayPosts(posts);
+
+  // Search filter
+  document.getElementById("searchBox").addEventListener("keyup", function() {
+    const filter = this.value.toLowerCase();
+    const filtered = posts.filter(post =>
+      post.title.toLowerCase().includes(filter) ||
+      post.content.toLowerCase().includes(filter)
+    );
+    displayPosts(filtered);
+  });
+</script>
+<button id="sortBtn">Sort Alphabetically</button>
+
+<script>
+  document.getElementById("sortBtn").addEventListener("click", () => {
+    const sorted = [...posts].sort((a, b) => a.title.localeCompare(b.title));
+    displayPosts(sorted);
+  });
+</script>
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Enquiry Form</title>
+  <style>
+    form { max-width: 500px; margin: 20px auto; }
+    label { display: block; margin-top: 10px; }
+    .error { color: red; font-size: 0.9em; }
+  </style>
+</head>
+<body>
+  <h1>Service/Volunteer/Sponsor Enquiry</h1>
+  <form id="enquiryForm" action="process-enquiry.php" method="post">
+    <label for="name">Full Name:</label>
+    <input type="text" id="name" name="name" required minlength="3">
+
+    <label for="email">Email Address:</label>
+    <input type="email" id="email" name="email" required>
+
+    <label for="phone">Phone Number:</label>
+    <input type="tel" id="phone" name="phone" pattern="[0-9]{10}" required>
+
+    <label for="enquiryType">Enquiry Type:</label>
+    <select id="enquiryType" name="enquiryType" required>
+      <option value="">--Select--</option>
+      <option value="service">Service</option>
+      <option value="product">Product</option>
+      <option value="volunteer">Volunteer</option>
+      <option value="sponsor">Sponsor</option>
+    </select>
+
+    <button type="submit">Submit Enquiry</button>
+    <div id="response"></div>
+  </form>
+
+  <script>
+    document.getElementById("enquiryForm").addEventListener("submit", function(event) {
+      event.preventDefault(); // stop default submission
+
+      const name = document.getElementById("name").value.trim();
+      const email = document.getElementById("email").value.trim();
+      const phone = document.getElementById("phone").value.trim();
+      const type = document.getElementById("enquiryType").value;
+
+      if (!name || !email || !phone || !type) {
+        document.getElementById("response").innerHTML = "<p class='error'>Please fill in all fields correctly.</p>";
+        return;
+      }
+
+      // Example response logic
+      let message = "";
+      if (type === "service") message = "Our services start from R500.";
+      if (type === "product") message = "Products are available in stock.";
+      if (type === "volunteer") message = "Thank you! Volunteers are always welcome.";
+      if (type === "sponsor") message = "Sponsorship packages start at R2000.";
+
+      document.getElementById("response").innerHTML = `<p>${message}</p>`;
+    });
+  </script>
+  <!DOCTYPE html>
+<html>
+<head>
+  <title>Contact Form</title>
+  <style>
+    form { max-width: 500px; margin: 20px auto; }
+    label { display: block; margin-top: 10px; }
+    .error { color: red; font-size: 0.9em; }
+  </style>
+</head>
+<body>
+  <h1>Contact Us</h1>
+  <form id="contactForm" action="send-email.php" method="post">
+    <label for="name">Full Name:</label>
+    <input type="text" id="name" name="name" required minlength="3">
+
+    <label for="email">Email Address:</label>
+    <input type="email" id="email" name="email" required>
+
+    <label for="messageType">Message Type:</label>
+    <select id="messageType" name="messageType" required>
+      <option value="">--Select--</option>
+      <option value="general">General</option>
+      <option value="feedback">Feedback</option>
+      <option value="support">Support</option>
+    </select>
+
+    <label for="message">Message:</label>
+    <textarea id="message" name="message" rows="5" required minlength="10"></textarea>
+
+    <button type="submit">Send Message</button>
+    <div id="response"></div>
+  </form>
+
+  <script>
+    document.getElementById("contactForm").addEventListener("submit", function(event) {
+      event.preventDefault();
+
+      const name = document.getElementById("name").value.trim();
+      const email = document.getElementById("email").value.trim();
+      const type = document.getElementById("messageType").value;
+      const message = document.getElementById("message").value.trim();
+
+      if (!name || !email || !type || message.length < 10) {
+        document.getElementById("response").innerHTML = "<p class='error'>Please complete all fields correctly.</p>";
+        return;
+      }
+
+      // Example AJAX simulation
+      document.getElementById("response").innerHTML = `<p>Thank you, ${name}. Your ${type} message has been sent successfully.</p>`;
+    });
+  </script>
+</body>
+</html>
+</body>
+</html>
+</body>
+</html>
+</body>
+</html>
+</html>

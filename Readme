@@ -1,0 +1,68 @@
+### JavaScript Enhancements (Interactive Elements)
+
+- **Accordions, Tabs, Modals**
+  - Implemented accordion sections for collapsible content.
+  - Added tab navigation using jQuery.
+  - Created modal popups for additional information.
+
+- **Interactive Maps**
+  - Integrated Leaflet map with markers and popups.
+
+- **Animations & Transitions**
+  - Added CSS transitions triggered by JavaScript for interactive effects.
+
+- **Advanced DOM Manipulation**
+  - Implemented dynamic list updates using JavaScript.
+
+- **Gallery with Lightbox**
+  - Built image gallery with lightbox functionality for larger image views.
+
+### Dynamic Content (Part 3)
+
+- **Dynamically Loaded Content**
+  - Implemented JavaScript to load posts from an array into the webpage.
+  - Structured posts with title and content sections.
+
+- **Search Functionality**
+  - Added search box to filter posts by title or content.
+  - Implemented real-time filtering as user types.
+
+- **Sorting**
+  - Added button to sort posts alphabetically for easier navigation.
+
+  ### SEO Enhancements (Part 3)
+
+- **On‑Page SEO**
+  - Added keyword research and integrated terms like "computer training Johannesburg".
+  - Created unique title tags and meta descriptions for each page.
+  - Structured content with H1, H2, and H3 tags.
+  - Optimised images with descriptive filenames and alt text.
+  - Updated URLs to be clean and descriptive.
+  - Added internal links between related course pages.
+  - Implemented responsive CSS for mobile‑friendliness.
+
+- **Off‑Page SEO**
+  - Began building backlinks through guest posts and partnerships.
+  - Promoted site on Facebook, LinkedIn, and Instagram.
+  - Registered business on Google Business Profile for local SEO.
+
+- **Technical SEO**
+  - Created `robots.txt` and `sitemap.xml`.
+  - Optimised page speed by compressing images and minifying CSS/JS.
+  - Implemented HTTPS and updated security measures.
+
+  ### Form Functionality and Validation (Part 4)
+
+- **Enquiry Form (enquiry.html)**
+  - Added fields for name, email, phone, and enquiry type.
+  - Implemented JavaScript validation for required fields and phone number format.
+  - Added dynamic response messages for services, products, volunteer, and sponsor enquiries.
+
+- **Contact Form (contact.html)**
+  - Added fields for name, email, message type, and full message.
+  - Implemented validation for minimum character length in message.
+  - Simulated AJAX submission with confirmation response.
+
+- **General Improvements**
+  - Used HTML5 validation attributes (`required`, `pattern`, `minlength`).
+  - Added error handling with user-friendly messages.
